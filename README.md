@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="Banner de Christian" width="100%">
+  <img src="ilustracion-banner-tecnologia-computadora-escritorio_107791-7920.png" alt="Banner de Christian" width="100%">
 </p>
 
 <h1 align="center">👋 ¡Hola! Soy Christian García González 💻</h1>
