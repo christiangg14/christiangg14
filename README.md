@@ -1,5 +1,6 @@
-<!-- Banner superior (opcional: sube una imagen llamada banner.png a este repositorio) -->
-<!-- ![Banner](banner.png) -->
+<p align="center">
+  <img src="banner.png" alt="Banner de Christian" width="100%">
+</p>
 
 <h1 align="center">👋 ¡Hola! Soy Christian García González 💻</h1>
 <p align="center">
